@@ -8,7 +8,7 @@
         padding: 0.5rem;
         font-size:1.125rem;
         line-height : 1.5em;
-        color:white
+        color:white;
         &::placeholder{
             color:#dee2e6;
         }
@@ -26,7 +26,7 @@
         display: flex;
         align-items:center;
         cursor:pointer;
-        transition: 0.1sbackground ease-in;
+        transition: 0.1s background ease-in;
         &:hover{
             background:#adb5bd;
         }
